@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle warm glow behind the icon -->
+    <path
+        android:fillColor="#22D97757"
+        android:pathData="M30,54 C30,42 45,36 54,46 C63,36 78,42 78,54 C78,66 63,72 54,62 C45,72 30,66 30,54 Z" />
+    <!-- Left loop of infinity -->
+    <path
+        android:fillColor="#D97757"
+        android:pathData="M54,49.5 C46.5,38.5 32,38.5 25,45 C18,51.5 18,61.5 25,68 C32,74.5 46.5,74.5 54,63.5 C49,60 41,56 36,54 C33,52.8 30,50 30,47 C30,42.5 35,40.5 40,41.5 C46,42.7 51,48 54,51.5 Z" />
+    <!-- Right loop with integrated speech bubble tail -->
+    <path
+        android:fillColor="#E08362"
+        android:pathData="M54,49.5 C57,48 62,42.7 68,41.5 C73,40.5 78,42.5 78,47 C78,51.5 72,56.5 64,57 C58,57.4 55,60 55,65 L52,73 L62,66 L65,65 C72,64.5 78,61.5 81,57 C85,51.5 85,42.5 78,36 C71,29.5 57,38.5 54,49.5 Z" />
+    <!-- Inner highlight loop for 3D depth -->
+    <path
+        android:fillColor="#F5B295"
+        android:pathData="M27,47 C33,40 46,42 52,49 C48,45 37,42 30,47 Z" />
+    <path
+        android:fillColor="#FFD8C9"
+        android:pathData="M56,51 C61,43 72,42 77,47 C74,45 64,44 57,51 Z" />
+
+
+
+</vector>
